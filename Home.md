@@ -3,4 +3,4 @@
 Hola mundo
 
 
-[Contacto](Contacto)
+[Contacto](Contact)
